@@ -1,11 +1,13 @@
 ﻿// begin with pseudocode
-using Spectre.Console;
+//using Spectre.Console;
 using IntArrayOps;
 
 #region StartupTasks
 // Clearscreen and Welcome message using Spectre.Console
-AnsiConsole.Clear();
-AnsiConsole.Write(new Panel("[gray]Assignment 2.4: Basic Array Operations Demonstration[/]").BorderColor(Color.MediumVioletRed));
+Console.Clear();
+//AnsiConsole.Write(new Panel("[gray]Assignment 2.4: Basic Array Operations Demonstration[/]").BorderColor(Color.MediumVioletRed));
+Console.Write("sa_2_4 atan2 quadrant array sum highest");
+//Console.Write("sa_2_4: Basic Array Operations Demonstration");
 
 // declare array object for manipulation
 Console.WriteLine("Input the number of elements to be stored in the array.");
@@ -192,6 +194,6 @@ while (true)
 // ------------------------------------------------------------------------
 // End of Code, wait for user to press enter, and clear background
 //Console.ReadLine();  // redundant since in 3rd part user already asked if they want to quit etc
-AnsiConsole.Clear();
+Console.Clear();
 //
 #endregion
